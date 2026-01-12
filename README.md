@@ -13,7 +13,7 @@ A Neovim port of the Batsignal theme.
 
 ```lua
 {
-  "your-username/batsignal.nvim",
+  "hafidbuilds/batsignal.nvim",
   lazy = false,
   priority = 1000,
   config = function()
