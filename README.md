@@ -24,15 +24,15 @@ A Neovim port of the Batsignal theme.
 
 ## Supported plugins
 
-- Aerial, alpha-nvim, barbar, bufferline, dashboard-nvim
-- nvim-cmp, blink.cmp, codeium, copilot, supermaven
-- telescope.nvim, fzf-lua, hop, leap, sneak, flash
-- gitsigns.nvim, vim-gitgutter, neogit, octo.nvim
-- nvim-tree.lua, neo-tree.nvim, nvim-navic
-- indent-blankline.nvim, indentmini.nvim, nvim-scrollbar
-- noice.nvim, nvim-notify, lspsaga.nvim, trouble.nvim
-- neotest, vim-illuminate, render-markdown.nvim, vimwiki
-- mini.* suite, which-key.nvim, yanky.nvim, rainbow-delimiters.nvim
+Aerial, alpha-nvim, barbar, bufferline, dashboard-nvim
+nvim-cmp, blink.cmp, codeium, copilot, supermaven
+telescope.nvim, fzf-lua, hop, leap, sneak, flash
+gitsigns.nvim, vim-gitgutter, neogit, octo.nvim
+nvim-tree.lua, neo-tree.nvim, nvim-navic
+indent-blankline.nvim, indentmini.nvim, nvim-scrollbar
+noice.nvim, nvim-notify, lspsaga.nvim, trouble.nvim
+neotest, vim-illuminate, render-markdown.nvim, vimwiki
+mini.* suite, which-key.nvim, yanky.nvim, rainbow-delimiters.nvim
 
 ## Attribution
 
