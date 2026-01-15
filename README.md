@@ -9,6 +9,8 @@ A Neovim port of the Batsignal theme.
 - Dark: `:colorscheme batsignal`
 - Light: `:colorscheme batsignal-light`
 
+## Installation
+
 ### Lazy.nvim
 
 ```lua
@@ -20,6 +22,43 @@ A Neovim port of the Batsignal theme.
     vim.cmd.colorscheme("batsignal")
   end,
 }
+```
+
+### packer.nvim
+
+```lua
+use {
+  "hafidbuilds/batsignal.nvim",
+  config = function()
+    vim.cmd.colorscheme("batsignal")
+  end,
+}
+```
+
+### vim-plug
+
+```vim
+Plug 'hafidbuilds/batsignal.nvim'
+
+colorscheme batsignal
+```
+
+### paq-nvim
+
+```lua
+require("paq")({
+  { "hafidbuilds/batsignal.nvim" },
+})
+
+vim.cmd.colorscheme("batsignal")
+```
+
+### dein.vim
+
+```vim
+call dein#add('hafidbuilds/batsignal.nvim')
+
+colorscheme batsignal
 ```
 
 ## Supported plugins
