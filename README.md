@@ -63,15 +63,17 @@ colorscheme batsignal
 
 ## Supported plugins
 
-Aerial, alpha-nvim, barbar, bufferline, dashboard-nvim
-nvim-cmp, blink.cmp, codeium, copilot, supermaven
-telescope.nvim, fzf-lua, hop, leap, sneak, flash
-gitsigns.nvim, vim-gitgutter, neogit, octo.nvim
-nvim-tree.lua, neo-tree.nvim, nvim-navic
-indent-blankline.nvim, indentmini.nvim, nvim-scrollbar
-noice.nvim, nvim-notify, lspsaga.nvim, trouble.nvim
-neotest, vim-illuminate, render-markdown.nvim, vimwiki
-mini.* suite, which-key.nvim, yanky.nvim, rainbow-delimiters.nvim
+| Category | Plugins |
+| --- | --- |
+| UI and buffers | Aerial, alpha-nvim, barbar, bufferline, dashboard-nvim |
+| Completion and AI | nvim-cmp, blink.cmp, codeium, copilot, supermaven |
+| Search and motion | telescope.nvim, fzf-lua, hop, leap, sneak, flash |
+| Git | gitsigns.nvim, vim-gitgutter, neogit, octo.nvim |
+| File tree and nav | nvim-tree.lua, neo-tree.nvim, nvim-navic |
+| Indentation and scroll | indent-blankline.nvim, indentmini.nvim, nvim-scrollbar |
+| Notifications and UX | noice.nvim, nvim-notify, lspsaga.nvim, trouble.nvim |
+| Testing and docs | neotest, vim-illuminate, render-markdown.nvim, vimwiki |
+| Misc | mini.* suite, which-key.nvim, yanky.nvim, rainbow-delimiters.nvim |
 
 ## Attribution
 
