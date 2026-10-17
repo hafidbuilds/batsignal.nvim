@@ -31,9 +31,10 @@ vim.opt.termguicolors = true
 ## Design
 
 This is an adaptation rather than a pixel-for-pixel copy of the VS Code theme.
-The dark variant intentionally retains its warm background and orange keywords;
-the light variant retains a white background and muted olive functions. Comments,
-code accents, and diagnostics are adjusted for readability.
+The dark variant uses the original's pure black background, subtle `#060606`
+cursor line, and `#222222` selection, while retaining orange keywords. The light
+variant retains a white background and muted olive functions. Comments, code
+accents, and diagnostics are adjusted for readability.
 
 Both variants use one highlight implementation with separate palettes. Equivalent
 HTML/JSX tags and classic/Tree-sitter punctuation use the same semantic styles.

@@ -35,6 +35,10 @@ for _, theme in ipairs({ "batsignal", "batsignal-light", "batsignal", "batsignal
 	check(prefix .. "variant changes the canvas", hl("Normal").bg ~= previous_background)
 	previous_background = hl("Normal").bg
 	check(prefix .. "colorscheme identity follows the variant", vim.g.colors_name == theme)
+	if theme == "batsignal" then
+		check(prefix .. "original black editor canvas", hl("Normal").bg == 0x000000)
+		check(prefix .. "inactive windows retain the black canvas", hl("NormalNC").bg == 0x000000)
+	end
 	check(
 		prefix .. "inactive tabs differ from current tabs",
 		not vim.deep_equal(hl("BufferInactive"), hl("BufferCurrent"))
